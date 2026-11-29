@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nguyễn Trần Trung Khoa — Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-inner">
+            <a href="#top" class="brand" id="nav-brand"></a>
+            <div class="nav-links">
+                <a href="#top">Trang Chủ</a>
+                <a href="#projects">Dự Án</a>
+                <a href="#skills">Học Vấn &amp; Kỹ Năng</a>
+                <a href="#contact">Liên Hệ</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero" id="top">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="badge-pill" id="hero-badge"></span>
+                <h1 id="hero-greeting"></h1>
+                <p class="hero-role" id="hero-role"></p>
+                <p class="hero-desc" id="hero-desc"></p>
+
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">Xem Dự Án</a>
+                    <a href="#contact" class="btn btn-outline">Liên Hệ Ngay</a>
+                </div>
+
+                <div class="social-row">
+                    <span>Kết nối với tôi:</span>
+                    <div id="social-links" class="social-links"></div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="avatar-ring">
+                    <img src="" alt="Ảnh đại diện" id="hero-avatar">
+                </div>
+                <div class="floating-card terminal-box">
+                    <div class="term-dots">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <pre id="terminal-text"></pre>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section" id="projects">
+            <div class="container">
+                <h2 class="section-title reveal">Dự Án Tiêu Biểu</h2>
+                <div class="projects-grid" id="projects-list"></div>
+            </div>
+        </section>
+
+        <section class="section section-alt" id="skills">
+            <div class="container">
+                <h2 class="section-title reveal">Học Vấn &amp; Kỹ Năng</h2>
+
+                <div class="skills-block reveal">
+                    <h3 class="sub-heading">Công Nghệ Cốt Lõi</h3>
+                    <div class="tech-row" id="core-tech-list"></div>
+                </div>
+
+                <div class="info-two-col">
+                    <div class="info-card reveal" id="edu-card"></div>
+                    <div class="info-card reveal" id="extra-card"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="contact-box reveal" id="contact-box"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p id="footer-text"></p>
+        </div>
+    </footer>
+
+    <script src="data.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+</html>
