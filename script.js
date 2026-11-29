@@ -29,12 +29,27 @@ function buildTechFragment(techArray) {
     return fragment;
 }
 
+function renderGreeting(greetingEl, greetingText) {
+    const fullName = "Nguyễn Trần Trung Khoa";
+    if (greetingText.includes(fullName)) {
+        const parts = greetingText.split(fullName);
+        const nameSpan = createElementWithText("span", "full-name", fullName);
+        greetingEl.replaceChildren(
+            document.createTextNode(parts[0]),
+            nameSpan,
+            document.createTextNode(parts.slice(1).join(fullName))
+        );
+    } else {
+        greetingEl.textContent = greetingText;
+    }
+}
+
 function renderHeroSection() {
     const cleanPhone = PROFILE_DATA.phone.replaceAll(" ", "");
 
     document.getElementById("nav-brand").textContent = PROFILE_DATA.brand;
     document.getElementById("hero-badge").textContent = PROFILE_DATA.badge;
-    document.getElementById("hero-greeting").textContent = PROFILE_DATA.greeting;
+    renderGreeting(document.getElementById("hero-greeting"), PROFILE_DATA.greeting);
     document.getElementById("hero-role").textContent = PROFILE_DATA.role;
     document.getElementById("hero-desc").textContent = PROFILE_DATA.description;
     document.getElementById("hero-avatar").src = PROFILE_DATA.avatar;

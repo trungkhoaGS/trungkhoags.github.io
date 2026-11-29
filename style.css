@@ -110,6 +110,11 @@ section[id] {
     margin-bottom: 12px;
 }
 
+.full-name {
+    display: block;
+    white-space: nowrap;
+}
+
 .hero-role {
     font-size: 1.15rem;
     font-weight: 600;
@@ -513,6 +518,10 @@ section[id] {
     .hero h1 {
         font-size: 2rem;
     }
+
+    .full-name {
+        font-size: clamp(1.45rem, 6.8vw, 2rem);
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -521,10 +530,10 @@ section[id] {
     }
 
     .reveal {
-    opacity: 0;
-    transform: translateY(42px);
-    transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
-                transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
-    transition-delay: var(--reveal-delay, 0ms);
+        opacity: 0;
+        transform: translateY(42px);
+        transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+                    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        transition-delay: var(--reveal-delay, 0ms);
     }
 }

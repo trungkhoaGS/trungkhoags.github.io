@@ -1,12 +1,12 @@
 const PROFILE_DATA = {
     brand: "Nguyễn Trần Trung Khoa",
     badge: "Web, App & Game ",
-    greeting: "Xin chào, tôi là Nguyễn Trần Trung Khoa",
+    greeting: "Xin chào, tôi là \nNguyễn Trần Trung Khoa",
     role: "> Web / App Developer & Indie Game Maker_",
     description:
-        "Sinh viên Công nghệ thông tin tại Học viện Hàng không Việt Nam (VAA). Tập trung phát triển web, ứng dụng di động và game nhàn rỗi chạy trên trình duyệt.",
+        "Sinh viên Công nghệ thông tin tại Học viện Hàng không Việt Nam (VAA). Tập trung phát triển web, ứng dụng di động và game .",
     avatar: "trungkhoa.jpg",
-    terminalLine: "> npm run deploy\n> Portfolio online 24/7",
+    terminalLine: "> npm run deploy\n> Portfolio online 24/7<",
     phone: "0398 765 642",
     email: "mokhoar26000@gmail.com",
     github: "https://github.com/mokhoar26000-sketch/",
