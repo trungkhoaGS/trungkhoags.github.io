@@ -20,13 +20,13 @@ const PROFILE_DATA = {
 
 const PROJECTS_DATA = [
     {
-        title: "Web Game Idle",
-        type: "Dự án Game Web",
+        title: "Web chuyển đối ảnh sang PDF",
+        type: "Dự án ảnh sang PDF",
         description:
-            "Game nhàn rỗi chạy trực tiếp trên trình duyệt, tự động tích lũy tài nguyên và nâng cấp chỉ số theo thời gian.",
-        tech: ["HTML5", "CSS3", "JavaScript"],
-        demoUrl: "https://username.github.io/ten-repo-game/",
-        codeUrl: "https://github.com/username/ten-repo-game"
+            "Chuyển đổi ảnh thành tệp PDF trực tiếp trên trình duyệt, hỗ trợ nhiều định dạng ảnh, giải nén và tùy chỉnh chất lượng.",
+        tech: ["java", "CSS", "HTML"],
+        demoUrl: "https://trungkhoags.github.io/pdf-tool/",
+        codeUrl: "https://github.com/trungkhoaGS/pdf-tool"
     },
     {
         title: "NOVA E-Commerce",
