@@ -52,8 +52,8 @@ const PROJECTS_DATA = [
         description:
             "Ứng dụng Android viết bằng Kotlin hỗ trợ sinh viên tra cứu và đăng ký môn học thuận tiện.",
         tech: ["Kotlin", "Android Studio"],
-        demoUrl: "https://link-tai-app.com",
-        codeUrl: "https://github.com"
+        demoUrl: "#",
+        codeUrl: "https://github.com/ducpeo111/quanlisinhvien"
     }
 ];
 
@@ -69,7 +69,7 @@ const EDUCATION_ITEMS = [
     },
     {
         title: "Định hướng phát triển",
-        detail: "Xây dựng web app, ứng dụng di động và các tựa game web nhẹ"
+        detail: "Xây dựng web app, ứng dụng di động và các tựa game web"
     }
 ];
 
